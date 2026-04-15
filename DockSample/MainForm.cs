@@ -220,6 +220,11 @@ namespace DockSample
                 this.dockPanel.Theme = this.vS2015DarkTheme1;
                 this.EnableVSRenderer(VisualStudioToolStripExtender.VsVersion.Vs2015, vS2015DarkTheme1);
             }
+            else if (sender == this.menuItemSchemaVS2026Coal)
+            {
+                this.dockPanel.Theme = this.vS2026CoalTheme1;
+                this.EnableVSRenderer(VisualStudioToolStripExtender.VsVersion.Vs2015, vS2026CoalTheme1);
+            }
 
             menuItemSchemaVS2005.Checked = (sender == menuItemSchemaVS2005);
             menuItemSchemaVS2003.Checked = (sender == menuItemSchemaVS2003);
@@ -232,6 +237,7 @@ namespace DockSample
             menuItemSchemaVS2015Light.Checked = (sender == menuItemSchemaVS2015Light);
             menuItemSchemaVS2015Blue.Checked = (sender == menuItemSchemaVS2015Blue);
             menuItemSchemaVS2015Dark.Checked = (sender == menuItemSchemaVS2015Dark);
+            menuItemSchemaVS2026Coal.Checked = (sender == menuItemSchemaVS2026Coal);
             if (dockPanel.Theme.ColorPalette != null)
             {
                 statusBar.BackColor = dockPanel.Theme.ColorPalette.MainWindowStatusBarDefault.Background;
